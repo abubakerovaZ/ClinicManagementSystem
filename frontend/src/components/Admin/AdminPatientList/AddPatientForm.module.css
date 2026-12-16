@@ -1,0 +1,113 @@
+.patientDetailPage {
+    padding: 20px;
+}
+
+.backLink {
+    margin-bottom: 20px;
+}
+
+.patientCard {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.patientAvatar {
+    margin-right: 20px;
+}
+
+.avatarImg {
+    width: 40px;
+    height: 40px;
+    background-color: #ccc;
+    border-radius: 50%;
+}
+
+.patientInfo {
+    font-size: 18px;
+}
+
+.tabs {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.tabs button {
+    margin-right: 10px;
+    padding: 10px 20px;
+    border: none;
+    background-color: #f0f0f0;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.tabs button.activeTab {
+    background-color: #ddd;
+}
+
+.tabContent {
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.patientInfoForm .formGroup {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.patientInfoForm label {
+    margin-right: 10px;
+    font-weight: bold;
+    min-width: 150px;
+    text-align: right;
+}
+
+.patientInfoForm input,
+.patientInfoForm select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 12px;
+    width: 500px;
+}
+
+.buttonGroup {
+    margin-top: 20px;
+    text-align: right;
+}
+
+.saveButton {
+    padding: 10px 20px;
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.saveButton:hover {
+    background-color: #45a049;
+}
+
+.backLink {
+    text-align: left;
+    font-size: 11px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.backLink a {
+    text-decoration: none;
+    color: inherit;
+    display: inline-flex;
+    align-items: center;
+}
+
+.backLink a::before {
+    content: '←';
+    margin-right: 5px;
+}

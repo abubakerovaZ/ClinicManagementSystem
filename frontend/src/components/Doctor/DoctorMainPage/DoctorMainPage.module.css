@@ -1,0 +1,190 @@
+.mainDocPage {
+    background-color: #f0f0f0;
+    border: 1px solid #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px auto;
+    font-size: 12px;
+}
+.dateToday{
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+.tabs {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.tabs button {
+    background-color: #702c52;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+}
+
+.tabs button.active {
+    background-color: #ffffff;
+    color: #66043a;
+    font-weight: bold;
+}
+
+.statusInClinic {
+    color: green;
+}
+
+.statusNotInClinic {
+    color: orange;
+}
+
+.docCurrentApoinment, .docAllApoinment {
+    padding: 10px;
+    background-color: white;
+    border-radius: 5px;
+}
+
+.docCurrentApoinment h3, .docAllApoinment h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.docCurrentApoinment p, .docAllApoinment p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.appointmentCard {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px 0;
+    position: relative;
+}
+
+.appointmentDetails {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.appointmentTime {
+    font-weight: bold;
+    font-size: 20px;
+    margin-right: 20px;
+}
+
+.patientInfo {
+    display: flex;
+    flex-direction: column;
+    margin-left: 10px;
+    text-align: left;
+}
+
+.patientName {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.appointmentActions {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+
+.appointmentActions button {
+    background-color: #ffffff;
+    color: #106385;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+
+.servicesTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.servicesTable th, .servicesTable td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.servicesTable th {
+    background-color: #f2f2f2;
+}
+
+.servicesTable td button {
+    background-color: #753057;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+
+
+.modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 500px;
+    width: 100%;
+    text-align: left;
+    font-size: 14px;
+}
+
+.formGroup {
+    margin-bottom: 15px;
+    height: 60px;
+}
+
+.textarea {
+    width: 98%;
+    height: 30px;
+    padding: 8px;
+}
+
+.modalActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.saveButton {
+    background-color: #4D1434;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.cancelButton {
+    background-color: #cccccc;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}

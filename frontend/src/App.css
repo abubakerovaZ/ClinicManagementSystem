@@ -1,0 +1,26 @@
+body, html {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  width: 100%; /* Изменено на 100% */
+}
+
+.main-container {
+  width: 1440px; /* Изменено на 1440px */
+  background-color: #ffffff;
+
+}
+.mainPage{
+  min-height: 800px;
+}
+
+.App {
+  text-align: center;
+  display: flex;
+
+  justify-content: center;
+   /* Добавлено */
+  width: 100%;
+}

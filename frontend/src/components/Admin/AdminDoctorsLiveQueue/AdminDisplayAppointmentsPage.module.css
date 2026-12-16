@@ -1,0 +1,84 @@
+.doctorSubTab {
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #e0e0e0;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.headerText {
+    display: flex;
+    flex-direction: column;
+}
+
+.slotInfo {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.table {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ccc;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.tableRow {
+    display: flex;
+    border-bottom: 1px solid #ccc;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.occupiedSlot, .emptySlot {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.occupiedSlot {
+    background-color: #f0f0f0;
+}
+
+.emptySlot {
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.slotTime {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.slotInfo {
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+.removeButton {
+    margin-top: 5px;
+    padding: 5px 10px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.removeButton:hover {
+    background-color: darkred;
+}
+
+.error {
+    color: red;
+    margin-bottom: 15px;
+}

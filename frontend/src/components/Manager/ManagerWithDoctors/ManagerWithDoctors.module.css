@@ -1,0 +1,97 @@
+.mainPage {
+    padding: 20px;
+}
+
+.title {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.usersTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.usersTable th, .usersTable td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+.usersTable th {
+    background-color: #f4f4f4;
+}
+
+.usersTable td {
+    background-color: #fff;
+}
+
+.usersTable tr:nth-child(even) td {
+    background-color: #f9f9f9;
+}
+
+.usersTable button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #e37c49;
+    color: white;
+    cursor: pointer;
+}
+
+.usersTable button:hover {
+    background-color: #617e56;
+}
+
+.modal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    right: auto;
+    bottom: auto;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    outline: none;
+    width: 300px;
+    text-align: center;
+
+}
+
+.modalContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.modalContent button {
+    margin: 5px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.modalContent button:first-of-type {
+    background-color: #28a745;
+    color: white;
+}
+
+.modalContent button:first-of-type:hover {
+    background-color: #218838;
+}
+
+.modalContent button:last-of-type {
+    background-color: #ffc107;
+    color: white;
+}
+
+.modalContent button:last-of-type:hover {
+    background-color: #e0a800;
+}
+
+.btnCancel{
+    background-color: #c38f4b;
+}

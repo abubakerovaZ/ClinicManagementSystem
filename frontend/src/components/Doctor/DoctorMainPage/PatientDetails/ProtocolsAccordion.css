@@ -1,0 +1,83 @@
+.accordion {
+    margin-bottom: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+}
+
+.accordion-summary {
+    cursor: pointer;
+    background-color: #f1f1f1;
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+    display: flex;
+    justify-content: left;
+}
+
+.accordion-summary h3 {
+    margin: 0;
+    font-size: 12px;
+}
+
+.accordion-details {
+    padding: 1em;
+    font-size: 13px;
+}
+.accordion-details p{
+    padding: 5px;
+    text-align: left;
+    margin: 0;
+}
+
+.protocol-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1em;
+}
+
+.protocol-table th,
+.protocol-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+    font-size: 11px;
+}
+
+.accordion-details ul{
+    text-align: left;
+}
+
+.protocol-table th {
+    background-color: #f2f2f2;
+}
+
+.print-button-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 10px;
+}
+
+.print-button-container button {
+    background-color: #93cf95; /* Green */
+    border: none;
+    color: white;
+    padding: 8px 15px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+}
+
+.print-button-container button:hover {
+    background-color: #717872;
+}
+
+
+@media print {
+    .no-print {
+        display: none;
+    }
+}

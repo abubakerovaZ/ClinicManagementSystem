@@ -1,0 +1,123 @@
+/* ModalForm.css */
+.modal-overlay {
+    background-color: rgba(0, 0, 0, 0.75);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 4px;
+    width: 400px;
+    max-width: 80%;
+}
+
+.modal-content select{
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.modal-content input{
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.modal-content label{
+    display: block;
+}
+
+.button-groupp {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.button-groupp button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+}
+.btnCansel{
+    background-color: orange;
+}
+.btnSave{
+    background-color: #6b916b;
+}
+
+button[type="button"]:nth-child(2) {
+    background-color: #aaaaaa; /* красный цвет для кнопки отмены */
+    color: black;
+}
+
+.delete-button {
+    background-color: #f44336; /* красный цвет для кнопки удаления */
+}
+
+.patient-input-container {
+    display: flex;
+    gap: 10px;
+}
+
+.patient-input-container input[type="text"]:nth-child(2) {
+    width: 150px;
+}
+
+.patient-dropdown {
+    border: 1px solid #ccc;
+    max-height: 150px;
+    overflow-y: auto;
+    background: white;
+    position: absolute;
+    z-index: 1001;
+    width: calc(100% - 40px);
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    max-width: 300px;
+}
+
+.patient-dropdown li {
+    padding: 8px 10px;
+    cursor: pointer;
+}
+
+.patient-dropdown li:hover {
+    background-color: #f0f0f0;
+}
+
+.create-patient-button {
+    background-color: #2196F3; /* синий цвет для кнопки создания */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+
+
+.error-message {
+    color: red;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Custom styles for events */
+.custom-event {
+    font-size: 12px;
+}
+
+
+

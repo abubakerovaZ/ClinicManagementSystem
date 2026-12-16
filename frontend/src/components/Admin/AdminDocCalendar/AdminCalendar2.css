@@ -1,0 +1,27 @@
+.mainPage {
+    padding: 20px;
+}
+
+.rbc-calendar {
+    border: 1px solid #ddd;
+}
+
+.rbc-event {
+    background-color: #007bff;
+    color: white;
+    padding: 2px 5px;
+    border-radius: 4px;
+}
+
+.rbc-toolbar {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #ddd;
+}
+
+.rbc-time-header {
+    background-color: #f8f9fa;
+}
+
+.rbc-time-content {
+    border-top: 1px solid #ddd;
+}

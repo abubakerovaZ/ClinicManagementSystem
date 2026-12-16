@@ -1,0 +1,111 @@
+
+
+.title {
+    text-align: center;
+    margin-top: 10px;
+    margin: 20px 0 20px;
+}
+
+.addButton {
+    background-color: #46ad8e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    width: 190px;
+    margin-left: 20px;
+}
+
+.addBtn{
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+    font-size: 11px;
+    background: none;
+    padding: 0 8px;
+    margin: 5px 8px;
+}
+
+
+.link:hover{
+    background-color: #46ad8e;
+}
+
+.docNum {
+    margin: 5px 0px 5px 20px;
+    font-size: 10px;
+    color: grey;
+}
+
+.containerSchedule {
+    padding: 20px;
+    background-color: #f0f0f0;
+    border-radius: 10px;
+}
+
+.dateNavigation {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.dateNavigation button {
+    font-size: 18px;
+    margin: 0 10px;
+    padding: 5px 10px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.dateNavigation button:hover {
+    background-color: #0056b3;
+}
+
+.scheduleTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.scheduleTable th, .scheduleTable td {
+    border: 1px solid #ccc;
+    padding: 6px;
+    text-align: center;
+    overflow: hidden;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.scheduleTable th {
+    background-color: #ffffff;
+    color: #000000;
+    margin: 0;
+    width: 90px;
+}
+
+.scheduleTable th p {
+    margin: 0;
+}
+
+
+.dateWeek {
+    margin: 0;
+}
+
+.weekDay {
+    margin: 0;
+}
+
+.scheduleHeadrest {
+    background-color: #d6d6d6;
+    color: #000000;
+}
+
+
+
+.btnClick{
+    background-color: #ffffff;
+    color: black;
+}

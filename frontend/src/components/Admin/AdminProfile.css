@@ -1,0 +1,25 @@
+.app-wrapper{
+    margin: 0 auto;
+    display:grid;
+    width: 1440px;
+
+
+    grid-template-areas:
+    "h"
+    "c";
+
+    grid-template-rows: 87px 1fr;
+    grid-template-columns: 1fr;
+
+    overflow: auto;
+}
+
+.header{
+    grid-area: h;
+    width: 1360px;
+    margin: 0px 40px;
+}
+
+.container{
+    grid-area: c;
+}

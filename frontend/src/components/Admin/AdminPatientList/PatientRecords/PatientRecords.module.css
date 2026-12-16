@@ -1,0 +1,90 @@
+.tableContainer {
+    margin-bottom: 20px;
+}
+
+.patientRecordsTable {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.patientRecordsTable th, .patientRecordsTable td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+    word-wrap: break-word;
+    font-size: 12px;
+}
+
+.patientRecordsTable th {
+    background-color: #f2f2f2;
+    font-size: 13px;
+}
+
+.patientRecordsTable th, .patientRecordsTable td {
+    width: 20%; /* Устанавливаем одинаковую ширину для всех столбцов */
+    overflow-wrap: break-word; /* Перенос текста на новую строку, если он не помещается */
+}
+
+.patientRecordsTable td:last-child {
+    width: auto; /* Оставляем ширину последнего столбца автоматической */
+}
+
+.actionButton {
+    margin-right: 5px;
+    padding: 4px 8px;
+    font-size: 12px;
+    cursor: pointer;
+    border: 1px solid #4D1434; /* Устанавливаем цвет края кнопок */
+    background-color: transparent;
+    color: #4D1434;
+    border-radius: 4px;
+}
+
+.actionButton:hover {
+    background-color: #4D1434;
+    color: white;
+}
+
+
+
+
+.modal {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 500px;
+    margin: auto;
+}
+
+.modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.75);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.confirmButton {
+    background-color: #d9534f;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.cancelButton {
+    background-color: #5bc0de;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+

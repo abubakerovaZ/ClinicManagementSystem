@@ -1,0 +1,65 @@
+.mainPage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+}
+
+.profileCard {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 350px;
+    text-align: center;
+}
+
+.profileHeader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.profileAvatar .avatarImg {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid #007BFF;
+    object-fit: cover;
+}
+
+.profileInfo {
+    margin-top: 10px;
+}
+
+.profileName {
+    font-size: 26px;
+    color: #333;
+}
+
+.profileRole {
+    font-size: 18px;
+    color: #777;
+}
+
+.profileDetails {
+    text-align: left;
+}
+
+.profileDetails .detailItem {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.profileDetails .detailItem label {
+    font-weight: bold;
+    color: #333;
+}
+
+.profileDetails .detailItem span {
+    color: #555;
+}

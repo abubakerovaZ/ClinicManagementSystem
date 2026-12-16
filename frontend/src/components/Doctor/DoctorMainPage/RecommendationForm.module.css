@@ -1,0 +1,76 @@
+/* RecommendationForm.module.css */
+
+.textarea {
+    width: 100%;
+    height: 100px;
+}
+
+.mainPage {
+    padding: 20px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    margin: 20px auto;
+    width: 60%;
+    text-align: left; /* Добавлено выравнивание текста по левому краю */
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.form-group button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #4D1434;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+ .btnCansel{
+    margin-left: 20px;
+    background-color: darkorange;
+}
+.btnAddRecom{
+    margin-left: 20px;
+
+}
+
+.printButton {
+    margin-bottom: 20px;
+    text-align: left; /* Добавлено выравнивание текста по левому краю */
+}
+
+.formContent {
+    margin-top: 20px;
+}
+
+.printable {
+    display: none;
+    margin-top: 20px;
+    text-align: left; /* Добавлено выравнивание текста по левому краю */
+}
+
+@media print {
+    .printable {
+        display: block;
+    }
+
+    .mainPage {
+        display: none;
+    }
+}

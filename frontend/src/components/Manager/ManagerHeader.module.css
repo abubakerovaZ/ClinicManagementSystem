@@ -1,0 +1,138 @@
+
+header {
+    position: fixed;
+    top: 0;
+    height: 57px;
+    width: 1360px;
+    align-items: center;
+    z-index: 1000;
+}
+
+.headerF{
+    height: 30px;
+    width: 1360px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.logo{
+    color: #971F61;
+    margin: 5px 15px;
+}
+
+.right_block{
+    margin: 5px 5px;
+}
+
+.admin-info {
+    color: rgb(0, 0, 0);
+    text-align: right;
+    margin-right: 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.admin-info,
+.logout-button {
+    display: inline-block;
+    vertical-align: middle;
+
+}
+
+.logout-button {
+    background-color: #66043a;
+    color: white;
+    border: none;
+    padding: 5px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-size: 10px;
+}
+
+.logout-button:hover {
+    background-color: #977086;
+}
+
+.additional-block {
+    display: flex;
+    align-items: center;
+    height: 27px;
+    background-color: #773258;
+    padding:0 20px;
+    font-size: 12px;
+}
+
+.additional-block a{
+    text-decoration: none;
+    color: white;
+}
+
+.menu-item {
+    text-align: center;
+    cursor: pointer;
+    padding: 5px 28px;
+    margin: 5px 0 0 0;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    color: rgb(255, 255, 255);
+}
+
+.menu-item.v.active {
+    background-color: #ffffff;
+    color: #773258;
+}
+.menu-item.v.active a{
+    color: #773258;
+}
+
+.menu-item.v:hover {
+    background-color: darkgrey;
+}
+
+.sub-menu {
+    position: fixed;
+    top: 57px;
+    width: 1340px;
+    align-items: center;
+    background-color: #ffffff;
+    font-size: 9px;
+    height: 20px;
+    padding-left: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    display: none;
+}
+.sub-menu.active {
+    display: flex;
+}
+
+.sub-menu-item {
+    background-color: white;
+    color: #971F61;
+    cursor: pointer;
+    padding: 3px 20px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    font-weight: bold;
+}
+.sub-menu-item a{
+    color: #971F61;
+}
+
+.sub-menu-item.active {
+    background-color: #ffffff;
+    color: rgb(122, 54, 54);
+    border-color: #971F61;
+}
+
+
+/*
+.container {
+    width: 1024px;
+    margin: 87px 0;
+    background-color: rgb(230, 235, 240);
+    height: 1800px;
+}*/

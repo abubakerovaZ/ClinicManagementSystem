@@ -1,0 +1,94 @@
+.mainPage {
+    padding: 20px;
+}
+
+.backLink {
+    text-align: left;
+    font-size: 11px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.backLink a {
+    text-decoration: none;
+    color: inherit;
+    display: inline-flex;
+    align-items: center;
+}
+
+.backLink a::before {
+    content: '←';
+    margin-right: 5px;
+}
+.title {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.formCard {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.inputGroup {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.inputGroup label {
+    margin-right: 10px;
+    font-weight: bold;
+    min-width: 150px;
+    text-align: right;
+}
+
+.inputGroup input,
+.inputGroup select,
+.inputGroup textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 12px;
+    width: 500px;
+}
+
+.inputGroup textarea {
+    resize: vertical;
+    height: 100px;
+}
+
+.buttonGroup {
+    margin-top: 20px;
+    text-align: right;
+}
+
+.buttonGroup button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.buttonGroup button:hover {
+    background-color: #45a049;
+}
+
+.specializationsList,
+.servicesList {
+    padding-left: 40px;
+    font-size: 12px;
+}
+
+.specializationsList li,
+.servicesList li {
+    text-align: left;
+    margin-bottom: 5px;
+
+}

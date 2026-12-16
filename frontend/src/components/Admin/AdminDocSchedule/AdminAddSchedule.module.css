@@ -1,0 +1,115 @@
+
+
+.linksLine {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.title {
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.chartContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+
+.searchContainer,
+.chartTypeContainer,
+.dateRangeContainer,
+.frequencyContainer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    padding: 5px;
+}
+
+.weekdaysContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 3px 0;
+}
+
+.searchContainer label,
+.chartTypeContainer label,
+.dateRangeContainer label,
+.frequencyContainer label {
+    font-size: 12px;
+    min-width: 150px;
+    padding: 5px;
+}
+
+#doctor-select,
+#chart-type-select,
+#frequency-select,
+#start-date,
+#end-date,
+input[type="time"] {
+    padding: 5px;
+    font-size: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+#doctor-select:focus,
+#chart-type-select:focus,
+#frequency-select:focus,
+#start-date:focus,
+#end-date:focus,
+input[type="time"]:focus {
+    border-color: #46ad8e;
+    box-shadow: 0 0 5px rgba(70, 173, 142, 0.5);
+}
+
+.infoBlock {
+    padding: 10px;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+}
+
+.day {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    padding: 3px 0;
+}
+
+.day label {
+    min-width: 150px;
+}
+
+.day input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+.submitButton {
+    padding: 10px 20px;
+    font-size: 18px;
+    color: #fff;
+    background-color: #46ad8e;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    align-self: center;
+    transition: background-color 0.3s;
+}
+
+.submitButton:hover {
+    background-color: #3c8f72;
+}
+
+.selectItems{
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}

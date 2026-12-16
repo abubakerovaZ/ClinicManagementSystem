@@ -1,0 +1,23 @@
+.vs/
+.idea/
+.vscode/
+**/bin/
+**/obj/
+**/node_modules/
+**/build/
+**/coverage/
+**/TestResults/
+*.user
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+*.mdf
+*.ldf
+*.bak
+*.ndf
+*.bacpac
+*.bcp
+*.trn
+~$*
+/Руководство пользователя.docx

@@ -1,0 +1,54 @@
+.card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 16px 0;
+    background-color: #fff;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.link {
+    color: #4D1434;
+    text-decoration: none;
+}
+
+.link:hover {
+    text-decoration: underline;
+}
+
+.services {
+    margin-top: 16px;
+}
+
+.services h4 {
+    margin-bottom: 8px;
+}
+
+.services table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.services th, .services td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+.actionButton {
+    background-color: #4D1434;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.actionButton:hover {
+    background-color: #66043a;
+}
