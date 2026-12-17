@@ -1,0 +1,3 @@
+# Exclude React source from GitHub Linguist language statistics.
+frontend/src/**/*.js -linguist-detectable
+frontend/src/**/*.jsx -linguist-detectable
